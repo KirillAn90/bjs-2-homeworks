@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/container.ts","./src/classes/booksrepository.ts","./src/interfaces/book.ts","./src/routes/books.ts"],"version":"5.9.3"}
