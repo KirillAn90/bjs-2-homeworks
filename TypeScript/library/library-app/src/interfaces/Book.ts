@@ -4,5 +4,5 @@ export interface Book {
   author: string;
   isbn: string;
   publicationYear: number;
-  genre?: string; // опциональное поле
+  genre?: string;
 }
